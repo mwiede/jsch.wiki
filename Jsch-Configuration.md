@@ -1,7 +1,7 @@
 There are different ways to configure the SSH connection made via Jsch:
 
 ## 1. use openssh `~/.ssh/config` and `~/.ssh/known_hosts` files
-Jsch provides the possibility to reuse existing `.ssh/config` files. See full documentation at <https://www.ssh.com/academy/ssh/config>
+Jsch provides the possibility to reuse existing `.ssh/config` files. See full documentation at <https://man.openbsd.org/ssh_config>
 
 ### Example with Public Key Authentication:
 
